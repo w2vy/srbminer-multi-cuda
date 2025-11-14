@@ -24,10 +24,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 python3
  && pip3 install --no-cache-dir nvidia-ml-py3 \
  && rm -rf /var/lib/apt/lists/*
 
-# Add fanset.py
-COPY fanset.py /usr/local/bin/fanset.py
-RUN chmod +x /usr/local/bin/fanset.py
-
 # Fetch SRBMiner-Multi
 # If you get a 404, check the release page for the exact filename for 2.9.8 and update SRB_ASSET
 # https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.9.8
